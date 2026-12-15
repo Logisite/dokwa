@@ -1,8 +1,4 @@
-/**
- * @dokwa/chain. The bitcoin wallet: descriptor, address, deposit, payout.
- *
- * The public surface is this file. Everything else in the package is internal.
- */
+/** The bitcoin wallet: descriptors, deposit address, balance and payouts. */
 
 export {
   chainDescriptors,

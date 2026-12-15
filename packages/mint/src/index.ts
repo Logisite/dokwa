@@ -1,8 +1,4 @@
-/**
- * @dokwa/mint. The venue's issuer: keyset, quotes, issue, spent list, swap.
- *
- * The public surface is this file. Everything else in the package is internal.
- */
+/** The venue's ecash mint: keyset, quotes, issue, spent list and swap. */
 
 export {
   openMint,

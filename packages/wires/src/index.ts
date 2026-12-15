@@ -1,9 +1,4 @@
-/**
- * @dokwa/wires: the Wire, relays, chain, peers, the queue, signal.
- *
- * The public surface is one entry point. Everything below it is a file that
- * answers the same two calls: `send`/`onBytes`, and `request` for the chain.
- */
+/** Relays, chain requests, peers, the outbox queue and the online signal. */
 
 export {
   createWire,

@@ -1,8 +1,4 @@
-/**
- * @dokwa/wallet. Holding, sending, receiving, verifying ecash.
- *
- * The public surface is this file. Everything else in the package is internal.
- */
+/** Holding, sending, receiving and checking ecash. */
 
 export { openWallet } from "./wallet.ts";
 export { openWalletStore, type DexieWalletStore } from "./store.ts";

@@ -1,9 +1,4 @@
-/**
- * @dokwa/records. Receipts, permission slips, badges, the lesson gate, and
- * the seal that keeps a slip's private half to its subject.
- *
- * The public surface is this file. Everything else in the package is internal.
- */
+/** Receipts, permission slips, badges and the lesson gate. */
 
 export {
   BADGE_KIND,

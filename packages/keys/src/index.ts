@@ -1,8 +1,4 @@
-/**
- * @dokwa/keys. One identity, one signer, the ecash signing maths, seal and open.
- *
- * The public surface is this file. Everything else in the package is internal.
- */
+/** Identity, event signing and the ecash signing maths. */
 
 export {
   createIdentity,
