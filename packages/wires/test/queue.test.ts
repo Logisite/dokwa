@@ -9,9 +9,10 @@
  * hold, survive, drain in order; the real relay drain is queue.live.test.ts.
  */
 
-// fake-indexeddb is in the lockfile as apps/web's devDependency. A file URL,
-// because a bare or relative specifier would be rebased by the test runner.
-import "file:///home/logisiteau/projects/hacks/dokwa-wt/wires/node_modules/.pnpm/fake-indexeddb@6.2.8/node_modules/fake-indexeddb/auto/index.mjs";
+// fake-indexeddb is in the lockfile as apps/web's devDependency. Importing
+// the store copy keeps the lockfile untouched, and the relative path keeps
+// the test working in any checkout.
+import "../../../node_modules/.pnpm/fake-indexeddb@6.2.8/node_modules/fake-indexeddb/auto/index.mjs";
 import { describe, expect, it } from "vitest";
 import type { Destination, Sent } from "@dokwa/core";
 import {

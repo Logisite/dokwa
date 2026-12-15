@@ -8,11 +8,9 @@
  */
 
 // fake-indexeddb is in the lockfile as apps/web's devDependency. Importing
-// the store copy directly keeps the lockfile untouched while giving the test
-// the browser's own IndexedDB semantics, which is what the reload below is
-// honestly measured against. A file URL, because a bare or relative
-// specifier would be rebased by the test runner's own module directory.
-import "file:///home/logisiteau/projects/hacks/dokwa-wt/wires/node_modules/.pnpm/fake-indexeddb@6.2.8/node_modules/fake-indexeddb/auto/index.mjs";
+// the store copy keeps the lockfile untouched, and the relative path keeps
+// the live test working in any checkout.
+import "../../../node_modules/.pnpm/fake-indexeddb@6.2.8/node_modules/fake-indexeddb/auto/index.mjs";
 import { describe, expect, it } from "vitest";
 import { finalizeEvent, generateSecretKey } from "nostr-tools";
 import type { Sent } from "@dokwa/core";
